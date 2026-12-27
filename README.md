@@ -1,3 +1,61 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# StringZilla With a Windows Compile Fix: Fast String Search and Hashing
+
+**StringZilla speeds up string search, hashing, sorting and edit distance with SIMD and GPU code. This copy adds a one-line fix so that it compiles with Microsoft Visual C++.**
+
+<a href="https://www.patreon.com/posts/139831592"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Wan2GP 1-Click Installer for Windows, RunPod &amp; Massed Compute"></a>
+<a href="https://furkangozukara.com/apps/wan2gp-1-click-installer-for-windows-runpod-massed-compute/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/@SECourses"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Wan2GP 1-Click Installer for Windows, RunPod & Massed Compute](https://www.patreon.com/posts/139831592)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [ashvardanian/StringZilla](https://github.com/ashvardanian/StringZilla)
+
+StringZilla is a library by ashvardanian for C, C++, CUDA, Python, Rust, Swift, JavaScript and Go. It uses the vector instructions of modern CPUs for work that standard string functions do more slowly.
+
+SECourses changed one line in include/stringzilla/types.h in December 2025, because the build had failed on Windows. The SECourses installer for Wan2GP, a video generation app, ships a pre-compiled StringZilla for the same reason.
+
+## 📖 Guides on furkangozukara.com
+
+- [Wan2GP 1-Click Installer for Windows, RunPod & Massed Compute](https://furkangozukara.com/apps/wan2gp-1-click-installer-for-windows-runpod-massed-compute/): Wan2GP runs Wan 2.1 and Wan 2.2 video models like Wan 2.2 Animate with optimized VRAM use, and this automatic installer sets it up with uv about 100x faster.
+- [How to Fix CUDA and C++ Build Errors for Python AI Apps on Windows](https://furkangozukara.com/guides/fix-cuda-cpp-build-errors-python-ai-windows/): Fix CUDA and C++ build errors in Python AI apps on Windows: set up Visual Studio, MSVC, CUDA 13.1 and 12.9.1, cuDNN, Python and PATH order the right way.
+- [AI Requirements Installer for Windows and Ubuntu: Python, CUDA and C++ in One Run](https://furkangozukara.com/guides/ai-requirements-installer-windows-ubuntu/): The AI requirements installer sets up Windows or Ubuntu for local AI apps in one run: Python 3.10-3.14, CUDA 12.9 and 13.2, cuDNN 9.20, C++ tools and FFmpeg.
+- [PC Setup, CUDA and Troubleshooting](https://furkangozukara.com/topics/pc-setup/): Make your PC AI-ready: the Windows and Ubuntu requirements installers, fixes for CUDA and C++ build errors, pre-compiled libraries, Hugging Face errors and installation tips.
+
+## 🧩 Related SECourses apps and posts
+
+- **[CUDA and C++ Tools Compiling Errors: Windows Fix Guide for AI Apps](https://www.patreon.com/posts/111553210)**: CUDA and C++ build errors in Python AI apps are solved once and for all: set up Visual Studio, CUDA 13.1 and 12.9.1, cuDNN, FFmpeg and TensorRT on Windows. ([guide](https://furkangozukara.com/apps/cuda-and-c-tools-compiling-errors-windows-fix-guide-for-ai-apps/))
+- **[AI Requirements Installers: 1-Click Windows & Ubuntu PC Setup](https://www.patreon.com/posts/172290854)**: AI Requirements Installers make a Windows or Ubuntu PC ready for local AI apps: NVIDIA driver, Python 3.10 to 3.14, CUDA 13.2, cuDNN 9.20 and C++ tools. ([guide](https://furkangozukara.com/apps/ai-requirements-installers-1-click-windows-ubuntu-pc-setup/))
+- **[Pre-Compiled Flash Attention & xFormers Wheels + CUDA Archs Guide](https://www.patreon.com/posts/159064759)**: Pre-compiled AI library wheels for Windows and Linux, such as Flash Attention 2.8.4 for Torch 2.11 and CUDA 13, built with the right CUDA archs for each GPU. ([guide](https://furkangozukara.com/apps/pre-compiled-flash-attention-xformers-wheels-cuda-archs-guide/))
+
+## ❓ Questions and answers
+
+**What did SECourses change in StringZilla?**
+
+One preprocessor check in include/stringzilla/types.h. The sz_at_least_ macro is now empty for the Microsoft compiler, which does not accept the static array size syntax.
+
+**Where is the installer that uses it?**
+
+The Wan2GP installer is on the [Wan2GP post on Patreon](https://www.patreon.com/posts/139831592). It brings a pre-compiled StringZilla, so you do not build it yourself.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # StringZilla 🦖
 
 ![StringZilla banner](https://github.com/ashvardanian/ashvardanian/blob/master/repositories/StringZilla-v4.jpg?raw=true)
